@@ -1,0 +1,70 @@
+📜 Privacy Policy for RAFFL
+
+Effective Date: 9/30/2025
+
+RAFFL we respect your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use the RAFFL mobile application (“App”).
+
+1. Information We Collect
+
+Account Information: When you create an account, we collect your email, username, and authentication details.
+
+Raffle Participation Data: We record when you enter raffles and store your username in a secure database (not visible to other users).
+
+Device & Usage Data: Firebase Analytics may collect information about your device, app version, and interactions within the app.
+
+Advertising Data: If you interact with ads (AdMob), some non-personal information (like device identifiers) may be collected by Google for ad personalization.
+
+2. How We Use Your Information
+
+To operate daily raffles (tracking entries, winners, and prize pool).
+
+To manage your account and coin balance.
+
+To improve the app through analytics.
+
+To show personalized ads (if enabled).
+
+3. Sharing of Information
+
+We do not sell your personal information.
+
+Raffle usernames are not shared publicly in the app.
+
+We may share data with trusted third-party services we use, such as Firebase (for authentication, analytics, and database) and Google AdMob (for ads).
+
+4. Data Retention
+
+Your account and raffle participation history are kept as long as your account is active.
+
+You may request deletion of your account and data at any time by contacting us.
+
+5. Security
+
+We use Firebase’s built-in security and Firestore access rules to protect your data.
+
+Only necessary information (such as raffle counts) is visible to other users.
+
+6. Children’s Privacy
+
+RAFFL is not directed at children under 13.
+
+Users under the minimum age in their country must have parental consent.
+
+7. Your Rights
+
+Depending on your location, you may have rights such as:
+
+Accessing your data.
+
+Requesting corrections.
+
+Requesting deletion of your account.
+
+8. Changes to This Policy
+
+We may update this policy from time to time. Changes will be posted in the app with the new effective date.
+
+9. Contact Us
+
+If you have questions about this Privacy Policy, contact us at:
+📧 miketveitnes@gmail.com
